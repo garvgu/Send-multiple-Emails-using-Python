@@ -1,0 +1,12 @@
+import smtplib as s
+ob = s.SMTP('smtp.gmail.com',587)
+ob.ehlo()
+ob.starttls()
+ob.login('garvitag614@gmail.com','uomz lypv anjf nqey')
+subject = "test python"
+body = "I Love Python"
+massage = 'subject:{}\n\n{}'.format(subject,body)
+listadd = ['garvitag614@gmail.com','garvita.gupta@moneyview.in']
+ob.sendmail('garvitag614@gmail.com',listadd,massage)
+print("send mail")
+ob.quit()
